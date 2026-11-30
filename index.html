@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>漢焰長明 - 三戰攻略知識庫</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>漢焰長明劇本 攻略百科</h1>
+        <p>AI 驅動遊戲知識庫 (基於秋石小軍師攻略)</p>
+    </header>
+    <main>
+        <section class="directory-section">
+        <h2>⚔️ 全陣營陣容強度目錄</h2>
+
+        <!-- 陣營選擇按鈕列 -->
+        <div class="faction-filter">
+            <button class="faction-btn active" data-filter="all">全部陣營</button>
+            <button class="faction-btn" data-filter="魏國">魏國</button>
+            <button class="faction-btn" data-filter="蜀國">蜀國</button>
+            <button class="faction-btn" data-filter="吳國">吳國</button>
+            <button class="faction-btn" data-filter="群雄">群雄</button>
+            <button class="faction-btn" data-filter="漢室">漢室</button>
+            <button class="faction-btn" data-filter="混合">混合陣營</button>
+        </div>
+
+        <div class="grid-container" id="lineup-grid">
+            <!-- ==================== 魏國陣容 (32隊) ==================== -->
+            <a href="lineups/wu-mou-qi.html" class="card" data-faction="魏國">
+                <h3>五謀騎 (SP荀彧)</h3>
+                <p>強度：T0 | 魏國騎兵主力，30速反彈盛氣凌敵</p>
+            </a>
+            <a href="lineups/xun-you-wu-mou-qi-1.html" class="card" data-faction="魏國">
+                <h3>荀攸五謀騎・獅子奮迅版 (SP荀彧)</h3>
+                <p>強度：T0 | 魏國驅散流五謀，靈動疾馳反制盛氣</p>
+            </a>
+            <a href="lineups/xun-you-wu-mou-qi-2.html" class="card" data-faction="魏國">
+                <h3>荀攸五謀騎・當鋒版 (SP荀彧)</h3>
+                <p>強度：T0 | 魏國配速連攜體系，荀攸一速先靈機破防</p>
+            </a>
+            <a href="lineups/wang-yi-qi.html" class="card" data-faction="魏國">
+                <h3>王異騎 (SP荀彧)</h3>
+                <p>強度：T1 | 魏國騎寶物體系，可依拒馬弓切換移花飛熊</p>
+            </a>
+            <a href="lineups/wu-mou-gong.html" class="card" data-faction="魏國">
+                <h3>五謀弓 (SP荀彧)</h3>
+                <p>強度：T1 | 雙弓寶物轉型五謀弓，拓印聚石成金體系</p>
+            </a>
+            <a href="lineups/xun-you-wu-mou-gong.html" class="card" data-faction="魏國">
+                <h3>荀攸五謀弓 (SP荀彧)</h3>
+                <p>強度：T1 | 魏國降屬控場弓，絕計折謀搭配荀攸主輸出</p>
+            </a>
+            <a href="lineups/xun-you-wu-mou-gong-2.html" class="card" data-faction="魏國">
+                <h3>荀攸五謀弓・賈詡SP郭嘉版 (賈詡)</h3>
+                <p>強度：T1 | 魏國平民非滿紅五謀弓，支援移花接木替換</p>
+            </a>
+            <a href="lineups/cheng-yu-wu-mou-qi.html" class="card" data-faction="魏國">
+                <h3>程昱五謀騎 (SP荀彧)</h3>
+                <p>強度：T1 | 魏國禁療五謀騎，對陣漢室體系具備優勢</p>
+            </a>
+            <a href="lineups/sp-xun-yu-tai-wei-dun.html" class="card" data-faction="魏國">
+                <h3>SP荀彧太尉盾 (司馬懿)</h3>
+                <p>強度：T1 | 鎮扼魅惑援護結合警戒，盾寶張春華體系</p>
+            </a>
+            <a href="lineups/si-ma-fei-xiong-qi.html" class="card" data-faction="魏國">
+                <h3>司馬飛熊騎 (司馬懿)</h3>
+                <p>強度：T1 | 魏國飛熊騎變陣，30速SP荀彧反彈盛氣</p>
+            </a>
+            <a href="lineups/xu-shi-tai-wei-dun-1.html" class="card" data-faction="魏國">
+                <h3>蓄勢太尉盾・曹操版 (司馬懿)</h3>
+                <p>強度：T1 | 形一滿寵高規避援護，熯天熾地專打藤甲法官</p>
+            </a>
+            <a href="lineups/xu-shi-tai-wei-dun-2.html" class="card" data-faction="魏國">
+                <h3>蓄勢太尉盾・王異版 (司馬懿)</h3>
+                <p>強度：T1 | 高紅王異替代曹操拉高魅惑率，形一蓄勢體系</p>
+            </a>
+            <a href="lineups/nv-wang-dun.html" class="card" data-faction="魏國">
+                <h3>女王盾 (司馬懿)</h3>
+                <p>強度：T1 | 魏國傳統太尉變陣，盾寶張春華搭配滿寵陷陣體系</p>
+            </a>
+            <a href="lineups/liu-si-ma-fei-xiong-qi.html" class="card" data-faction="魏國">
+                <h3>劉司馬飛熊騎 (司馬懿)</h3>
+                <p>強度：T1 | SP劉曄高額回復驅動飛熊軍，支援移花接木替換</p>
+            </a>
+            <a href="lineups/cao-zhen-fei-xiong-jun.html" class="card" data-faction="魏國">
+                <h3>曹真飛熊軍 (司馬懿)</h3>
+                <p>強度：T1 | SP曹真援助草船保駕飛熊體系，可替換移花接木</p>
+            </a>
+            <a href="lineups/shan-he-dun.html" class="card" data-faction="魏國">
+                <h3>山河盾 (曹操)</h3>
+                <p>強度：T2 | 魏國雙核法盾，盾寶賈詡當鋒兵無搭配郝昭</p>
+            </a>
+            <a href="lineups/dun-dun-dun.html" class="card" data-faction="魏國">
+                <h3>惇惇盾 (曹操)</h3>
+                <p>強度：T2 | 魏國藤甲魚鱗反擊盾，夏侯惇援助反打體系</p>
+            </a>
+            <a href="lineups/rong-guang-qiang.html" class="card" data-faction="魏國">
+                <h3>榮光槍 (SP荀彧)</h3>
+                <p>強度：T2 | 魏國三速連攜槍兵，王元姬輔佐張遼鎖頭輸出</p>
+            </a>
+            <a href="lineups/liao-ji-qi-1.html" class="card" data-faction="魏國">
+                <h3>遼姬騎・郭嘉版 (張遼)</h3>
+                <p>強度：T2 | 魏國鋒矢速攻騎，王元姬比張遼快1速連攜</p>
+            </a>
+            <a href="lineups/jia-tai-wei.html" class="card" data-faction="魏國">
+                <h3>賈太尉 (賈詡)</h3>
+                <p>強度：T2 | 盾寶賈詡偽書眾志主輸出，搭配藤甲援助曹操</p>
+            </a>
+            <a href="lineups/liao-ji-qi-2.html" class="card" data-faction="魏國">
+                <h3>遼姬騎・曹操版 (曹操)</h3>
+                <p>強度：T2 | 奸雄沉重曹操輔佐張遼，前3回合極限鎖頭</p>
+            </a>
+            <a href="lineups/jian-xiong-qi.html" class="card" data-faction="魏國">
+                <h3>奸雄騎 (曹操)</h3>
+                <p>強度：T2 | 魏國雙核爆頭騎，夏侯淵與張遼161速以上先手</p>
+            </a>
+            <a href="lineups/zi-jin-gong.html" class="card" data-faction="魏國">
+                <h3>紫金弓 (SP荀彧)</h3>
+                <p>強度：T2 | 弓寶SP荀彧第1速先手，輔佐SP龐德高頻破軍</p>
+            </a>
+            <a href="lineups/wang-zuo-qi.html" class="card" data-faction="魏國">
+                <h3>王佐騎 (曹操)</h3>
+                <p>強度：T2 | 魏國雙法核控制騎，妖氣援助曹操保駕護航</p>
+            </a>
+            <a href="lineups/wang-zuo-qi-2.html" class="card" data-faction="魏國">
+                <h3>王佐騎・SP荀彧版 (曹操)</h3>
+                <p>強度：T2 | SP荀彧快過SP郭嘉1速並反彈盛氣凌敵</p>
+            </a>
+            <a href="lineups/hao-zhao-tai-wei-dun.html" class="card" data-faction="魏國">
+                <h3>郝昭太尉盾 (郝昭)</h3>
+                <p>強度：T3 | 形一陣降配版太尉盾，保留鋒矢陣給其他主力</p>
+            </a>
+            <a href="lineups/xu-hui-gong.html" class="card" data-faction="魏國">
+                <h3>旭輝弓 (SP荀彧)</h3>
+                <p>強度：T3 | 弓寶SP荀彧搭配鍾會太平上兵，最高智賈詡帶援助</p>
+            </a>
+            <a href="lineups/yuan-qi-2.html" class="card" data-faction="魏國">
+                <h3>淵騎 (夏侯淵)</h3>
+                <p>強度：T3 | 162速夏侯淵速攻騎，開荒前期強勢建議兩週後轉型</p>
+            </a>
+            <a href="lineups/si-ma-dun.html" class="card" data-faction="魏國">
+                <h3>司馬盾 (司馬懿)</h3>
+                <p>強度：T4 | 藤甲草船搭配郝昭形一蓄勢經典防守盾</p>
+            </a>
+            <a href="lineups/wei-fa-qi-2.html" class="card" data-faction="魏國">
+                <h3>魏法騎 (曹操)</h3>
+                <p>強度：T4 | 曹操靈機草船輔佐程昱、賈詡雙法輸出</p>
+            </a>
+            <a href="lineups/bao-tou-qi-1.html" class="card" data-faction="魏國">
+                <h3>爆頭騎・郭嘉版 (張遼)</h3>
+                <p>強度：T4 | 張遼搭配夏侯淵雙核突擊，郭嘉統率虎豹鐵騎保駕</p>
+            </a>
+            <a href="lineups/bao-tou-qi-2.html" class="card" data-faction="魏國">
+                <h3>爆頭騎・王元姬版 (王元姬)</h3>
+                <p>強度：T4 | 王元姬連擊增益輔佐張遼、162速夏侯淵鎖頭</p>
+            </a>
+
+            <!-- ==================== 蜀國陣容 (30隊) ==================== -->
+            <a href="lineups/zhen-e-fa-guan-dun-ma-dai.html" class="card" data-faction="蜀國">
+                <h3>鎮扼法官盾・馬岱版 (SP關羽)</h3>
+                <p>強度：T0 | 蜀國最強法官盾體系，鎮扼援護馬岱降傷防萬軍</p>
+            </a>
+            <a href="lineups/fa-guan-dun-ma-dai.html" class="card" data-faction="蜀國">
+                <h3>法官盾・馬岱藤甲版 (SP關羽)</h3>
+                <p>強度：T0 | 藤甲魚鱗減傷流法官盾，敵火多可換陷陣營</p>
+            </a>
+            <a href="lineups/zhen-e-fa-guan-dun-xing-cai.html" class="card" data-faction="蜀國">
+                <h3>鎮扼法官盾・星彩版 (SP關羽)</h3>
+                <p>強度：T0 | 星彩統率承傷搭配拓鎮扼援護與魚鱗陣體系</p>
+            </a>
+            <a href="lineups/xing-cai-fa-guan-dun.html" class="card" data-faction="蜀國">
+                <h3>星彩法官盾 (SP關羽)</h3>
+                <p>強度：T0 | 藤甲魚鱗雙減傷星彩盾，SP法正非攻蓄勢續航</p>
+            </a>
+            <a href="lineups/zhen-e-fa-guan-dun-liu-bei.html" class="card" data-faction="蜀國">
+                <h3>鎮扼法官盾・劉備版 (SP關羽)</h3>
+                <p>強度：T0 | 昭烈劉備援護補控，依藏器有無切換奇謀方略</p>
+            </a>
+            <a href="lineups/shu-zhi-dun.html" class="card" data-faction="蜀國">
+                <h3>蜀智盾 (龐統)</h3>
+                <p>強度：T0 | 盾兵形態蜀智體系，神算天機諸葛亮搭配拓鎮扼</p>
+            </a>
+            <a href="lineups/zhu-ge-fa-guan-dun.html" class="card" data-faction="蜀國">
+                <h3>諸葛法官盾 (SP關羽)</h3>
+                <p>強度：T0 | 蜀國反制主動戰法頂配盾，敵火多可換陷陣營</p>
+            </a>
+            <a href="lineups/fa-guan-dun-liu-bei.html" class="card" data-faction="蜀國">
+                <h3>法官盾・劉備藤甲版 (SP關羽)</h3>
+                <p>強度：T1 | 劉備高回復搭配藤甲魚鱗物理雙減傷體系</p>
+            </a>
+            <a href="lineups/jiang-wei-fa-guan-dun.html" class="card" data-faction="蜀國">
+                <h3>姜維法官盾 (SP關羽)</h3>
+                <p>強度：T1 | 漢焰長明專屬轉・形一陣，姜維削屬兼副輸出</p>
+            </a>
+            <a href="lineups/zhao-yun-fa-guan-dun.html" class="card" data-faction="蜀國">
+                <h3>法官盾・趙雲版 (SP關羽)</h3>
+                <p>強度：T1 | 轉・形一陣推高SP法正700智力，趙雲洞察承傷</p>
+            </a>
+            <a href="lineups/long-zhong-dun.html" class="card" data-faction="蜀國">
+                <h3>龍忠盾 (SP諸葛亮)</h3>
+                <p>強度：T1 | 武鋒陣黃忠單核反擊盾，搭配SP諸葛亮錦囊</p>
+            </a>
+            <a href="lineups/guan-yu-shu-gong.html" class="card" data-faction="蜀國">
+                <h3>關羽蜀弓 (SP諸葛亮)</h3>
+                <p>強度：T1 | 雁行陣先登死士蜀弓變陣，關羽龐統雙核爆發</p>
+            </a>
+            <a href="lineups/qi-lin-gong.html" class="card" data-faction="蜀國">
+                <h3>麒麟弓 (姜維)</h3>
+                <p>強度：T1 | 雁行陣麒麟弓變陣，對陣皇馬槍與漢室弓具小優勢</p>
+            </a>
+            <a href="lineups/tai-bai-qi-lin-gong.html" class="card" data-faction="蜀國">
+                <h3>太白麒麟弓 (姜維)</h3>
+                <p>強度：T1 | 姜維刮骨盛氣控場流麒麟，整軍方略穩定續航</p>
+            </a>
+            <a href="lineups/sp-huang-yue-ying-long-feng-gong.html" class="card" data-faction="蜀國">
+                <h3>SP黃月英龍鳳弓 (諸葛亮)</h3>
+                <p>強度：T2 | 訓兵振旅S弓SP黃月英輔佐龐統、諸葛亮</p>
+            </a>
+            <a href="lineups/sp-huang-yue-ying-long-feng-che.html" class="card" data-faction="蜀國">
+                <h3>SP黃月英龍鳳車 (諸葛亮)</h3>
+                <p>強度：T2 | 訓兵振旅S器械龐統體系，SP黃月英蓄勢靈機輔助</p>
+            </a>
+            <a href="lineups/wu-feng-bei-fa-dun.html" class="card" data-faction="蜀國">
+                <h3>武鋒北伐盾 (SP諸葛亮)</h3>
+                <p>強度：T2 | 武鋒陣挑撥吸收摧鋒斷刃減傷，專克皇馬體系</p>
+            </a>
+            <a href="lineups/bei-fa-qiang.html" class="card" data-faction="蜀國">
+                <h3>北伐槍 (SP諸葛亮)</h3>
+                <p>強度：T2 | 尾速因利制權張苞體系，對陣SP馬超可換盛氣</p>
+            </a>
+            <a href="lineups/shu-zhi-dun-2.html" class="card" data-faction="蜀國">
+                <h3>叔侄盾 (SP諸葛亮)</h3>
+                <p>強度：T2 | 帶關興軍師先攻一速，張苞快過關興1點</p>
+            </a>
+            <a href="lineups/wang-hong-qiang.html" class="card" data-faction="蜀國">
+                <h3>網紅槍 (張飛)</h3>
+                <p>強度：T2 | 黃月英全加速防SP荀彧反彈盛氣凌敵</p>
+            </a>
+            <a href="lineups/deng-feng-xiong.html" class="card" data-faction="蜀國">
+                <h3>等風熊 (姜維)</h3>
+                <p>強度：T2 | 開荒打地等級差壓制，一速關妹先手解控</p>
+            </a>
+            <a href="lineups/xi-feng-qi.html" class="card" data-faction="蜀國">
+                <h3>西風騎 (姜維)</h3>
+                <p>強度：T2 | 劉備快過姜維1速先回復，趙雲威謀控場</p>
+            </a>
+            <a href="lineups/tian-shui-gong.html" class="card" data-faction="蜀國">
+                <h3>天水弓 (姜維)</h3>
+                <p>強度：T2 | 帶公孫瓚軍師前期戰場佔優，打地先換八門</p>
+            </a>
+            <a href="lineups/long-hu-dun.html" class="card" data-faction="蜀國">
+                <h3>龍虎盾 (趙雲)</h3>
+                <p>強度：T3 | 援助趙雲草船威謀輔佐武鋒SP關羽輸出</p>
+            </a>
+            <a href="lineups/shu-qiang-1.html" class="card" data-faction="蜀國">
+                <h3>蜀槍・SP關羽版 (諸葛亮)</h3>
+                <p>強度：T3 | 第1速草船青州關銀屏，快過SP關羽1速先手控制</p>
+            </a>
+            <a href="lineups/shu-qi.html" class="card" data-faction="蜀國">
+                <h3>蜀騎 (劉備)</h3>
+                <p>強度：T3 | 昭烈劉備與援助趙雲輔佐SP關羽，趙雲快過關羽1速</p>
+            </a>
+            <a href="lineups/sp-guan-yu-dong-cha-qiang.html" class="card" data-faction="蜀國">
+                <h3>SP關羽洞察槍 (SP關羽)</h3>
+                <p>強度：T3 | 1速趙雲、2速關銀屏、3速SP關羽，依藏器切換方略</p>
+            </a>
+            <a href="lineups/qi-men-lian-huan-qiang.html" class="card" data-faction="蜀國">
+                <h3>奇門連環槍 (SP諸葛亮)</h3>
+                <p>強度：T3 | 槍散記龐統搭配千里關羽，錦囊妙計高頻連攜</p>
+            </a>
+            <a href="lineups/guan-yu-dong-cha-qiang.html" class="card" data-faction="蜀國">
+                <h3>關羽洞察槍 (趙雲)</h3>
+                <p>強度：T3 | 專打五謀臣體系，3踩踏配置優於關關張與關關魏</p>
+            </a>
+            <a href="lineups/shu-qiang-2.html" class="card" data-faction="蜀國">
+                <h3>蜀槍・張飛版 (諸葛亮)</h3>
+                <p>強度：T3 | 盛氣防突擊兼當鋒破防，搭配張飛破陣爆發輸出</p>
+            </a>
+	    <a href="lineups/fu-nv-qiang.html" class="card" data-faction="蜀國">
+                <h3>父女槍 (關羽)</h3>
+                <p>強度：T3 | 165速以上關銀屏先手震懾，雄烈張飛大戟士連攜</p>
+            </a>
+            <a href="lineups/tao-yuan-dun.html" class="card" data-faction="蜀國">
+                <h3>桃園盾 (劉備)</h3>
+                <p>強度：T3 | 盾寶關羽搭配雄烈張飛，依敵主將調整箕形陣或千里</p>
+            </a>
+            <a href="lineups/han-zhong-dun.html" class="card" data-faction="蜀國">
+                <h3>漢中盾 (姜維)</h3>
+                <p>強度：T3 | 盾寶姜維奪魂當鋒破防，昭烈劉備與魏延雙核輸出</p>
+            </a>
+            <a href="lineups/wei-yan-dong-cha-qiang.html" class="card" data-faction="蜀國">
+                <h3>魏延洞察槍 (趙雲)</h3>
+                <p>強度：T4 | 洞察趙雲臥薪嘗膽控場，搭配魏延準備戰法瞬發</p>
+            </a>
+            <a href="lineups/shu-qiang-3.html" class="card" data-faction="蜀國">
+                <h3>蜀槍・趙雲版 (諸葛亮)</h3>
+                <p>強度：T4 | 神算天機諸葛亮盛氣韜心，輔佐趙雲與165速關銀屏</p>
+            </a>
+            <a href="lineups/shu-qi-2.html" class="card" data-faction="蜀國">
+                <h3>蜀騎・姜維版 (姜維)</h3>
+                <p>強度：T4 | 姜維奪魂上兵主輸出，趙雲草船威謀搭配箕形關銀屏</p>
+            </a>
+	    <a href="lineups/xu-ruo-dun-liu-wei-zhang.html" class="card" data-faction="蜀國">
+                <h3>虛弱盾・劉魏張 (劉備)</h3>
+                <p>強度：T4 | 魏延威謀絕其虛弱控場，搭配雄烈張飛剛勇爆發</p>
+            </a>
+            <a href="lineups/sp-shu-qiang.html" class="card" data-faction="蜀國">
+                <h3>SP蜀槍 (SP諸葛亮)</h3>
+                <p>強度：T4 | 妖氣天機SP諸葛亮錦囊輔佐關羽、165速關銀屏</p>
+            </a>
+            <a href="lineups/xu-ruo-dun-liu-wei-guan.html" class="card" data-faction="蜀國">
+                <h3>虛弱盾・劉魏關 (劉備)</h3>
+                <p>強度：T4 | 盾寶關羽依敵主將調整箕形或千里，搭配魏延虛弱</p>
+            </a>
+            <a href="lineups/lv-mao-qi.html" class="card" data-faction="蜀國">
+                <h3>綠帽騎 (姜維)</h3>
+                <p>強度：T4 | 姜維奪魂上兵輸出，搭配關羽與165速關銀屏震懾</p>
+            </a>
+            <a href="lineups/sp-shu-zhi.html" class="card" data-faction="蜀國">
+                <h3>SP蜀智 (SP諸葛亮)</h3>
+                <p>強度：T4 | 一速SP諸葛亮先發制人，弓寶法正保駕最高智龐統</p>
+            </a>
+            <a href="lineups/wu-hu-qiang.html" class="card" data-faction="蜀國">
+                <h3>五虎槍 (趙雲)</h3>
+                <p>強度：T4 | 經典五虎羈絆，含港澳台服與國服張飛兵書切換說明</p>
+            </a>
+	    <a href="lineups/jiang-dong-jiao-gong.html" class="card" data-faction="吳國">
+                <h3>江東嬌弓 (無雙大喬)</h3>
+                <p>強度：T1 | 援助無雙大喬搭配孫尚香、無雙小喬雙核輸出</p>
+            </a>
+            <a href="lineups/she-ji-gong.html" class="card" data-faction="吳國">
+                <h3>社稷弓 (SP周瑜)</h3>
+                <p>強度：T1 | 雍雅尾速陸遜疊加長焰層數，一速程普轉・形一陣</p>
+            </a>
+            <a href="lineups/zhen-e-du-du-gong.html" class="card" data-faction="吳國">
+                <h3>鎮扼都督弓 (SP周瑜)</h3>
+                <p>強度：T1 | 拓鎮扼魅惑援助體系連戰強，踩踏SP呂蒙補控</p>
+            </a>
+            <a href="lineups/xing-yi-du-du-gong.html" class="card" data-faction="吳國">
+                <h3>形一都督弓 (SP周瑜)</h3>
+                <p>強度：T1 | 一速SP呂蒙草船轉・形一陣，搭配雍雅尾速陸遜</p>
+            </a>
+            <a href="lineups/zhen-e-shen-huo-gong.html" class="card" data-faction="吳國">
+                <h3>鎮扼神火弓 (周瑜)</h3>
+                <p>強度：T1 | 陸遜快過周瑜1速專打SP馬超，支援程普平替</p>
+            </a>
+            <a href="lineups/zhen-e-shen-huo-qiang.html" class="card" data-faction="吳國">
+                <h3>鎮扼神火槍 (周瑜)</h3>
+                <p>強度：T1 | 樂奏槍寶周瑜奪魂風助爆發，喬裝踩踏呂蒙繳械</p>
+            </a>
+	    <a href="lineups/dian-huo-gong.html" class="card" data-faction="吳國">
+                <h3>點火弓 (SP周瑜)</h3>
+                <p>強度：T1 | 雍雅尾速陸遜疊加長焰層數，一速踩踏SP呂蒙控場</p>
+            </a>
+            <a href="lineups/shen-huo-gong-1.html" class="card" data-faction="吳國">
+                <h3>神火弓・周瑜SP呂蒙版 (周瑜)</h3>
+                <p>強度：T1 | 陸遜快過周瑜1速專打SP馬超，支援程普平替</p>
+            </a>
+            <a href="lineups/shen-huo-gong-2.html" class="card" data-faction="吳國">
+                <h3>神火弓・SP周瑜呂蒙版 (SP周瑜)</h3>
+                <p>強度：T1 | 喬裝踩踏呂蒙搭配雍雅尾速陸遜，雁行陣續航體系</p>
+            </a>
+            <a href="lineups/lao-zhou-yu-shen-huo-gong.html" class="card" data-faction="吳國">
+                <h3>老周瑜神火弓 (周瑜)</h3>
+                <p>強度：T1 | 樂奏周瑜搭配眾志呂蒙，陸遜快1速專打SP馬超</p>
+            </a>
+            <a href="lineups/lao-zhou-yu-rou-gong-1.html" class="card" data-faction="吳國">
+                <h3>老周瑜肉弓・SP呂蒙版 (周瑜)</h3>
+                <p>強度：T1 | 援助踩踏SP呂蒙計窮震懾敵軍，太史慈雙突擊破防</p>
+            </a>
+            <a href="lineups/lao-zhou-yu-rou-gong-2.html" class="card" data-faction="吳國">
+                <h3>老周瑜肉弓・程普版 (周瑜)</h3>
+                <p>強度：T1 | 弓寶最高速程普草船臨危保護，周瑜太史慈雙核輸出</p>
+            </a>
+	    <a href="lineups/peng-ci-xiang-xiang-wu-qi.html" class="card" data-faction="吳國">
+                <h3>碰瓷香香吳騎 (周泰)</h3>
+                <p>強度：T1 | 孫尚香快過凌統1速先手爆發，6000兵高性價比碰瓷</p>
+            </a>
+            <a href="lineups/sha-ma-gong.html" class="card" data-faction="吳國">
+                <h3>殺馬弓 (周瑜)</h3>
+                <p>強度：T2 | 喬裝踩踏呂蒙搭配弓寶程普雁行陣，專克突擊騎兵</p>
+            </a>
+            <a href="lineups/kang-kai-gong-1.html" class="card" data-faction="吳國">
+                <h3>慷慨弓・SP呂蒙版 (甘寧)</h3>
+                <p>強度：T2 | 援助踩踏SP呂蒙站二號位抗線，一速甘寧草船解控</p>
+            </a>
+            <a href="lineups/kang-kai-gong-2.html" class="card" data-faction="吳國">
+                <h3>慷慨弓・程普版 (甘寧)</h3>
+                <p>強度：T2 | 弓寶程普臨危雁行保駕，搭配一速甘寧與破防太史慈</p>
+            </a>
+            <a href="lineups/kang-kai-gong-3.html" class="card" data-faction="吳國">
+                <h3>慷慨弓・呂蒙版 (甘寧)</h3>
+                <p>強度：T2 | 踩踏呂蒙臨危當鋒控場，甘寧快過太史慈1速先解控</p>
+            </a>
+            <a href="lineups/sun-quan-wu-qi.html" class="card" data-faction="吳國">
+                <h3>孫權吳騎 (孫權)</h3>
+                <p>強度：T2 | 專打漢室弓與拒馬弓體系，白板孫權亦可嘗試配置</p>
+            </a>
+	    <a href="lineups/sun-quan-wu-qiang.html" class="card" data-faction="吳國">
+                <h3>孫權吳槍 (孫權)</h3>
+                <p>強度：T3 | 槍寶孫權搭配白毦兵呂蒙，雲龍劇本可拜師魯肅升3S</p>
+            </a>
+            <a href="lineups/peng-ci-dang-feng-qi.html" class="card" data-faction="吳國">
+                <h3>碰瓷當鋒騎 (周泰)</h3>
+                <p>強度：T3 | 186速凌統搭配161速太史慈，6000兵低損碰瓷體系</p>
+            </a>
+            <a href="lineups/tian-wang-gong.html" class="card" data-faction="吳國">
+                <h3>天王弓 (孫權)</h3>
+                <p>強度：T3 | 孫權與陸遜雙法核輸出，搭配援助程普雁行陣保護</p>
+            </a>
+            <a href="lineups/hu-chen-gong-1.html" class="card" data-faction="吳國">
+                <h3>虎臣弓・錦帆雙核版 (甘寧)</h3>
+                <p>強度：T4 | 滿紅太史慈175速先手破防，搭配錦帆軍雙核爆發</p>
+            </a>
+            <a href="lineups/hu-chen-gong-2.html" class="card" data-faction="吳國">
+                <h3>虎臣弓・白馬單核版 (甘寧)</h3>
+                <p>強度：T4 | 滿紅甘寧搭配白馬義從先攻爆發，適合白板太史慈</p>
+            </a>
+            <a href="lineups/hu-chen-qi.html" class="card" data-faction="吳國">
+                <h3>虎臣騎 (甘寧)</h3>
+                <p>強度：T4 | 騎寶甘寧搭配西涼鐵騎與盛氣凌敵，前幾回合爆發</p>
+            </a>
+	    <a href="lineups/tong-yong-huang-ma-qiang.html" class="card" data-faction="群雄">
+                <h3>通用皇馬槍 (SP馬超)</h3>
+                <p>強度：T0 | 群雄版本頂配皇馬，雍雅尾速SP皇甫嵩精準解控</p>
+            </a>
+            <a href="lineups/lv-ma-qi.html" class="card" data-faction="群雄">
+                <h3>呂馬騎 (SP馬超)</h3>
+                <p>強度：T1 | SP馬超搭配無雙踩踏呂布與騎寶許攸，雙核突擊爆發</p>
+            </a>
+            <a href="lineups/diao-chan-huang-ma-qiang.html" class="card" data-faction="群雄">
+                <h3>貂蟬皇馬槍 (SP馬超)</h3>
+                <p>強度：T1 | 訓兵振旅S槍貂蟬魅惑吸傷補控，保駕全武SP馬超</p>
+            </a>
+            <a href="lineups/da-di-huang-ma-qiang.html" class="card" data-faction="群雄">
+                <h3>打地皇馬槍 (SP馬超)</h3>
+                <p>強度：T1 | 鋒矢陣最大化SP馬超開荒打地輸出，打架需換回常規戰法</p>
+            </a>
+            <a href="lineups/40-wen-hou-gong.html" class="card" data-faction="群雄">
+                <h3>40溫侯弓 (許攸)</h3>
+                <p>強度：T1 | 武鋒陣左慈搭配血刃引弦40呂布，持續普攻疊傷體系</p>
+            </a>
+            <a href="lineups/diao-ma-gong.html" class="card" data-faction="群雄">
+                <h3>貂馬弓 (SP馬超)</h3>
+                <p>強度：T1 | 訓兵振旅SP馬超轉弓兵，搭配SP盧植與SP貂蟬雙輔助</p>
+            </a>
+	    <a href="lineups/yan-xing-huang-ma-gong.html" class="card" data-faction="群雄">
+                <h3>雁行皇馬弓 (SP馬超)</h3>
+                <p>強度：T1 | 訓兵振旅SP馬超轉弓S，雍雅尾速SP皇甫嵩解控</p>
+            </a>
+            <a href="lineups/yuan-shu-bao-fa-gong.html" class="card" data-faction="群雄">
+                <h3>袁術爆發弓 (袁術)</h3>
+                <p>強度：T1 | 帶魏延軍師速攻爆發弓，200+速SP袁紹壓制張關黃</p>
+            </a>
+            <a href="lineups/wu-lei-bi-yue-dun.html" class="card" data-faction="群雄">
+                <h3>五雷閉月盾 (貂蟬)</h3>
+                <p>強度：T1 | 訓兵振旅貂蟬輔佐天公張角，左慈快過張角1速解控</p>
+            </a>
+            <a href="lineups/wu-lei-bi-yue-gong.html" class="card" data-faction="群雄">
+                <h3>五雷閉月弓 (貂蟬)</h3>
+                <p>強度：T2 | 弓寶貂蟬魅惑威謀控場，搭配武鋒左慈與太平張角</p>
+            </a>
+            <a href="lineups/wu-feng-yuan-ma-qiang.html" class="card" data-faction="群雄">
+                <h3>武鋒袁馬槍 (SP袁紹)</h3>
+                <p>強度：T2 | 武鋒陣SP袁紹承傷，內戰及對陣虎臣、關張黃效果佳</p>
+            </a>
+            <a href="lineups/wen-hou-gong.html" class="card" data-faction="群雄">
+                <h3>溫侯弓 (許攸)</h3>
+                <p>強度：T2 | 武鋒陣左慈搭配無雙踩踏呂布，當鋒斷刃雙突擊破防</p>
+            </a>
+	    <a href="lineups/zhu-jun-qun-gong.html" class="card" data-faction="群雄">
+                <h3>朱儁群弓 (SP袁紹)</h3>
+                <p>強度：T2 | 1速SP朱儁防SP馬超先判定，號令SP袁紹全武爆發</p>
+            </a>
+            <a href="lineups/zhang-jiao-qun-rou-gong.html" class="card" data-faction="群雄">
+                <h3>張角群肉弓 (SP董卓)</h3>
+                <p>強度：T2 | SP貂蟬受治療疊加高達40%減傷，配合踩踏回血</p>
+            </a>
+            <a href="lineups/sp-yuan-shao-qun-rou-gong.html" class="card" data-faction="群雄">
+                <h3>SP袁紹群肉弓 (SP董卓)</h3>
+                <p>強度：T2 | 雙踩踏搭配SP貂蟬治療減傷體系，號令袁紹輸出</p>
+            </a>
+            <a href="lineups/wu-feng-sp-ma-chao-qiang.html" class="card" data-faction="群雄">
+                <h3>武鋒SP馬超槍 (許攸)</h3>
+                <p>強度：T2 | 最高智許攸吃暫避武鋒承傷，20-30速SP馬超輸出</p>
+            </a>
+            <a href="lineups/di-pei-ma-chao.html" class="card" data-faction="群雄">
+                <h3>低配馬超 (SP馬超)</h3>
+                <p>強度：T2 | 槍寶許攸搭配左慈臨危草船，依敵方調整馬超速度</p>
+            </a>
+            <a href="lineups/xu-ling-che.html" class="card" data-faction="群雄">
+                <h3>蓄靈車 (貂蟬)</h3>
+                <p>強度：T2 | 訓兵振旅貂蟬帶蓄勢靈機輔佐天公張角攻城體系</p>
+            </a>
+	    <a href="lineups/wu-lei-bi-yue-dun-2.html" class="card" data-faction="群雄">
+                <h3>五雷閉月盾・沮授版 (貂蟬)</h3>
+                <p>強度：T2 | 訓兵振旅貂蟬輔佐天公張角，沮授延長負面與治療</p>
+            </a>
+            <a href="lineups/feng-shi-san-xian-dun.html" class="card" data-faction="群雄">
+                <h3>鋒矢三仙盾 (張角)</h3>
+                <p>強度：T2 | 一速左慈眾志刮骨保駕，可用武鋒陣平替鋒矢陣</p>
+            </a>
+            <a href="lineups/kong-zhi-xing-wen-hou-gong.html" class="card" data-faction="群雄">
+                <h3>控制型溫侯弓 (SP袁紹)</h3>
+                <p>強度：T3 | 裸衣當鋒SP袁紹搭配摧鋒速乘呂布，雙核破防控場</p>
+            </a>
+            <a href="lineups/zhang-jiao-fei-xiong.html" class="card" data-faction="群雄">
+                <h3>張角飛熊 (張角)</h3>
+                <p>強度：T3 | 天師舉義選天公妙道全兵種S，飛熊軍配合三仙高回復</p>
+            </a>
+            <a href="lineups/zhang-jiao-gu-tou-dun.html" class="card" data-faction="群雄">
+                <h3>張角骨頭盾 (張角)</h3>
+                <p>強度：T4 | 一速左慈與二速藤甲兀突骨雙解控，保駕天公張角</p>
+            </a>
+            <a href="lineups/feng-shi-zhang-jiao-dun.html" class="card" data-faction="群雄">
+                <h3>鋒矢張角盾 (張角)</h3>
+                <p>強度：T4 | 援助藤甲SP皇甫嵩與左慈快過張角1速先手解控</p>
+            </a>
+            <a href="lineups/zhang-jiao-qun-gong.html" class="card" data-faction="群雄">
+                <h3>張角群弓 (SP袁紹)</h3>
+                <p>強度：T4 | 175速號令疾馳SP袁紹先手，實戰建議優先用SP朱儁</p>
+            </a>
+            <a href="lineups/wu-feng-yuan-shao.html" class="card" data-faction="群雄">
+                <h3>武鋒袁紹 (SP袁紹)</h3>
+                <p>強度：T4 | 藤甲草船SP袁紹主將承傷，輔佐天公張角中後期爆發</p>
+            </a>
+            <a href="lineups/mo-ka-gong.html" class="card" data-faction="群雄">
+                <h3>摩卡弓 (許攸)</h3>
+                <p>強度：黑科技 | 董白輔佐反擊流呂布，搭配武鋒許攸與錦帆軍</p>
+            </a>
+	    <a href="lineups/han-shi-gong-1.html" class="card" data-faction="漢室">
+                <h3>漢室弓・剛柔盧植版 (SP曹操)</h3>
+                <p>強度：T0 | 剛柔桃園搭配SP貂蟬受治療減傷體系，一速SP盧植先登</p>
+            </a>
+            <a href="lineups/han-shi-gong-2.html" class="card" data-faction="漢室">
+                <h3>漢室弓・草船盧植版 (SP曹操)</h3>
+                <p>強度：T0 | 草船借箭強化解控續航，搭配一速雁行SP盧植</p>
+            </a>
+            <a href="lineups/han-shi-gong-3.html" class="card" data-faction="漢室">
+                <h3>漢室弓・SP董卓版 (SP曹操)</h3>
+                <p>強度：T0 | SP董卓帶妖氣踩踏雁行桃園，輔佐SP曹操與SP貂蟬</p>
+            </a>
+            <a href="lineups/40-lv-bu-ju-ma-gong.html" class="card" data-faction="漢室">
+                <h3>40呂布拒馬弓 (40呂布)</h3>
+                <p>強度：T1 | 血刃引弦40呂布主輸出，搭配SP盧植與SP貂蟬雙輔助</p>
+            </a>
+            <a href="lineups/sp-lu-zhi-tai-shi-gong.html" class="card" data-faction="漢室">
+                <h3>SP盧植太師弓 (SP盧植)</h3>
+                <p>強度：T1 | SP董卓帶桃園上兵反擊輸出，配合SP貂蟬高減傷體系</p>
+            </a>
+            <a href="lineups/lu-xun-han-shi-gong.html" class="card" data-faction="漢室">
+                <h3>陸遜漢室弓 (SP曹操)</h3>
+                <p>強度：T1 | 連營踩踏陸遜搭配久戰回血，觸發SP貂蟬疊加高額減傷</p>
+            </a>
+	    <a href="lineups/sp-xun-yu-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>SP荀彧漢肉弓 (SP荀彧)</h3>
+                <p>強度：T1 | 弓寶SP荀彧與SP貂蟬雙核心，搭配習武扶漢陸遜</p>
+            </a>
+            <a href="lineups/han-shi-huang-ma-qiang.html" class="card" data-faction="漢室">
+                <h3>漢室皇馬槍 (SP馬超)</h3>
+                <p>強度：T1 | 一速SP荀彧解煩衛輔佐，雍雅尾速SP皇甫嵩解控</p>
+            </a>
+            <a href="lineups/jia-xu-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>賈詡漢肉弓 (SP董卓)</h3>
+                <p>強度：T1 | 漢陣營賈詡奪魂上兵輸出，配合SP貂蟬治療減傷體系</p>
+            </a>
+            <a href="lineups/sp-zhu-jun-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>SP朱儁漢肉弓 (SP董卓)</h3>
+                <p>強度：T1 | 形一剛柔SP朱儁搭配桃園SP董卓，高減傷連戰體系</p>
+            </a>
+            <a href="lineups/mei-ren-lian-huan-gong.html" class="card" data-faction="漢室">
+                <h3>美人連環弓 (SP董卓)</h3>
+                <p>強度：T1 | 無雙踩踏漢呂布突擊爆發，SP貂蟬與SP董卓雙輔助</p>
+            </a>
+            <a href="lineups/yuan-shu-fei-xiong-qi.html" class="card" data-faction="漢室">
+                <h3>袁術飛熊騎 (袁術)</h3>
+                <p>強度：T1 | 曹操與袁術轉漢陣營組2+1漢飛熊，專克突擊騎兵</p>
+            </a>
+            <a href="lineups/zhang-rang-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>張讓漢肉弓 (SP董卓)</h3>
+                <p>強度：T2 | 弓散記張讓文武上兵持續輸出，配合踩踏回血觸發減傷</p>
+            </a>
+            <a href="lineups/zhang-jiao-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>張角漢肉弓 (SP董卓)</h3>
+                <p>強度：T2 | 習武扶漢天公張角主輸出，SP貂蟬疊加高額減傷保護</p>
+            </a>
+            <a href="lineups/sp-yuan-shao-han-rou-gong.html" class="card" data-faction="漢室">
+                <h3>SP袁紹漢肉弓 (SP董卓)</h3>
+                <p>強度：T2 | 號令踩踏SP袁紹掣刀疾風輸出，搭配雙輔助高續航</p>
+            </a>
+
+            <!-- 未收錄陣營提示框 -->
+            <div class="empty-faction-msg" id="empty-msg">
+                目前尚未收錄此陣營隊伍，請依 AGENTS.md 規範上傳圖片或新增分頁。
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const filterBtns = document.querySelectorAll('.faction-btn');
+        const cards = document.querySelectorAll('#lineup-grid .card');
+        const emptyMsg = document.getElementById('empty-msg');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const selected = btn.getAttribute('data-filter');
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+                    if (selected === 'all' || card.getAttribute('data-faction') === selected) {
+                        card.style.display = '';
+                        visibleCount++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                emptyMsg.style.display = visibleCount === 0 ? 'block' : 'none';
+            });
+        });
+    </script>
+        <h2>📖 開荒與遊戲機制教學</h2>
+        <div class="grid-container">
+            <a href="lineups/fa-ma-ke.html" class="card">
+                <h3>開荒神隊：法馬恪</h3>
+                <p>20級前碰瓷與打地，目前最流行的SP馬超開荒法</p>
+            </a>
+            <a href="guides/peng-ci.html" class="card">
+                <h3>碰瓷隊伍原理與實戰</h3>
+                <p>以極低兵力換取野地守軍高戰損的核心技巧</p>
+            </a>
+            <a href="guides/wen-lue.html" class="card">
+                <h3>經史文略選擇指南</h3>
+                <p>四大天賦樹解析，各階段不走彎路的核心點法</p>
+            </a>
+        </div>
+    </main>
+    <footer>
+        <p>建立者：大同大學 資工3A 林泓頵 (411306114) | 依據 AGENTS.md 規則自動生成</p>
+    </footer>
+</body>
+</html>
